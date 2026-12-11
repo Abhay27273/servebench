@@ -1,0 +1,5 @@
+# Harness only. Install vLLM and SGLang in SEPARATE virtualenvs (their torch pins often conflict).
+aiohttp>=3.9
+numpy>=1.26
+matplotlib>=3.8   # plots in bench.report
+pytest>=8         # tests
